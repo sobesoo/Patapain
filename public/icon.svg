@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#16151A"/>
+  <!-- Tarot arched card frame with fine gold 1px-style border -->
+  <rect x="64" y="46" width="384" height="420" rx="192" fill="#211F29" stroke="#FBBF24" stroke-width="5"/>
+  <rect x="82" y="64" width="348" height="384" rx="174" fill="none" stroke="#E0AAFF" stroke-width="2" stroke-opacity="0.45"/>
+  <!-- Crescent moon above -->
+  <path d="M276 112a42 42 0 1 0 36 62 34 34 0 1 1-36-62z" fill="#FBBF24"/>
+  <!-- Four-point alchemical stars -->
+  <path d="M168 158l5 13 13 5-13 5-5 13-5-13-13-5 13-5z" fill="#38BDF8"/>
+  <path d="M352 192l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#E0AAFF"/>
+  <!-- Lunar sourdough dome -->
+  <path d="M138 334c0-66 52-116 118-116s118 50 118 116c0 30-20 52-52 52H190c-32 0-52-22-52-52z" fill="#F8FAFC" stroke="#FBBF24" stroke-width="3"/>
+  <!-- Amethyst mystic slash / grigne -->
+  <path d="M198 242c34 15 74 46 102 92" stroke="#9D4EDD" stroke-width="14" stroke-linecap="round" fill="none"/>
+  <path d="M236 232c24 12 52 34 74 68" stroke="#E0AAFF" stroke-width="6" stroke-linecap="round" fill="none"/>
+</svg>

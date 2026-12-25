@@ -1,0 +1,6 @@
+{
+  "name": "Patapain",
+  "description": "Simulateur et guide de panification mobile-first PWA : calculateur de recettes sur mesure, rétroplanning inversé, mode cuisine guidé et carnet de bord.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
